@@ -1,0 +1,6 @@
+{
+  "name": "Taskflow — Interactive To-Do Workspace",
+  "description": "A responsive, keyboard-friendly to-do list and task planner with Local Storage persistence, inline editing, filtering, and project submission tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
